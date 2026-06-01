@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chez Nous 225 | Premium Ivorian Food</title>
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Div pour le fond de particules (Particles.js) -->
+    <div id="particles-js"></div>
+
+    <!-- Contenu Principal (Mobile-First) -->
+    <main>
+        <!-- Ton Header avec le Logo à clics -->
+        <header>
+            <h1 id="logo">Chez Nous 225 🇨🇮</h1>
+        </header>
+
+        <!-- Section Menu (Exemple de plat) -->
+        <section class="menu">
+            <div class="plat-card" data-aos="fade-up" onclick="ajouterAuPanier('Garba', 1500)">
+                <img src="assets/garba.jpg" alt="Garba">
+                <h3>Garba Classique</h3>
+                <p>1 500 FCFA</p>
+                <button class="btn-add">Ajouter <i class="fas fa-plus"></i></button>
+            </div>
+        </section>
+
+        <!-- Bouton Panier flottant -->
+        <div id="panier-flottant" onclick="ouvrirPanier()">
+            <i class="fas fa-shopping-bag"></i> <span id="panier-count">0</span>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- CDN Confetti pour la surprise du logo -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
